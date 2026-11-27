@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Eugene%20Okoro&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer&descAlignY=60&descSize=22" width="100%" alt="Eugene Okoro, AI/ML Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Daniel%20OEugene&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer&descAlignY=60&descSize=22" width="100%" alt="Daniel Eugene, AI/ML Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Adaptive+learning+systems;Healthcare+AI;Agentic+AI+systems;From+model+to+interface" alt="Adaptive learning systems, healthcare AI, agentic AI systems" />
 
