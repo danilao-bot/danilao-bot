@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Adaptive+learning+systems;Healthcare+AI;Agentic+AI+systems;From+model+to+interface" alt="Adaptive learning systems, healthcare AI, agentic AI systems" />
 
-📍 Abuja, Nigeria
 
 </div>
 
