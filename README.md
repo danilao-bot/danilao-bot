@@ -1,37 +1,37 @@
-# Hi there, I'm Daniel
+# Hi, I'm Eugene Okoro
 
-AI/ML Engineer & Computer Science Student based in Abuja, Nigeria  
-Focused on **Adaptive Learning**, **Healthcare AI**, and **Agentic Systems**.
----
-### About Me
-- **Education:** CS Student exploring AI/ML architectures and full-stack systems.
-- **Current Focus:** Building intelligent AI agents, medical support platforms, and adaptive learning tools.
-- **Specialties:** Full-stack development, API design, and local/cloud AI integrations.
-- **Workflow:** Driven by clean code, atomic Git commits, and branch-based collaboration.
----
-### Tech Stack
-**Languages & Backend:**  
-`Python` · `TypeScript` · `JavaScript` · `FastAPI` · `Node.js`
-**Frontend & Mobile:**  
-`Next.js` · `React Native` · `Tailwind CSS` · `HTML5/CSS3`
-**Databases & AI Tools:**  
-`PostgreSQL` · `Supabase` · `Prisma` · `Ollama` · `DataHub`
+**AI/ML engineer and Computer Science student at Veritas University, Abuja, Nigeria.**
+I build adaptive learning systems, healthcare AI, and agentic tools, from the model to the interface.
 
 ---
-### Featured Repositories
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[synex-ai](https://github.com/danilao-bot/synex-ai)** | Intelligent AI Data Engineering Agent built for the DataHub Hackathon. | `Python` `AI Agent` |
-| **[novacare](https://github.com/danilao-bot/novacare)** | Early detection cardiovascular risk web platform for healthcare pros. | `JavaScript` `AI` |
-| **[firstaid](https://github.com/danilao-bot/firstaid)** | Voice-first AI coordinator for emergency assistance in critical minutes. | `TypeScript` `AI` |
-| **[banking-app](https://github.com/danilao-bot/banking-app)** | Core Banking Management System built on OOP architecture and FastAPI. | `TypeScript` `FastAPI` |
+
+## Featured projects
+
+- **[Alcademia](https://github.com/danilao-bot/alcademia-mvp)**: adaptive learning platform. I built the Bayesian Knowledge Tracing (BKT) logic, the BKT-driven multimodal content sequencing, and the AI architecture.
+- **[Synex](https://github.com/danilao-bot/synex)**: autonomous AI data engineering agent powered by DataHub, built for the DataHub Agent Hackathon. I built the AI agent and the frontend. *Python*
+- **[FirstAid AI](https://github.com/danilao-bot/firstaid)**: voice-first AI coordinator for emergency assistance in critical minutes. [Live demo](https://firstaid-ai-blond.vercel.app). *TypeScript, React, Express*
+- **[ThermoSense AI](https://github.com/danilao-bot/Thermo-sense-AI-)**: AI health monitoring and early-warning system that analyses temperature patterns and other physiological signals. Built for the Future Health Digital Innovation Challenge. *Python*
+- **[NovaCare](https://github.com/danilao-bot/novacare)**: web platform for early detection of cardiovascular risk, built for healthcare professionals. *JavaScript*
+- **[PathSight](https://github.com/danilao-bot/pathsight-ai)**: AI visual assistant for blind and low-vision Nigerians, built for the Data Science Nigeria AI for the Visually Impaired Hackathon.
+
 ---
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+## Tech stack
+
+**AI and data:** Python, Ollama, DataHub
+**Backend:** FastAPI, Node.js, PostgreSQL, Supabase, Prisma
+**Frontend and mobile:** TypeScript, JavaScript, React, Next.js, React Native, Tailwind CSS, HTML/CSS
+
 ---
-### Connect with Me
-- **Email:** budgetboss001@gmail.com
-- **LinkedIn:** [linkedin.com/in/your-linkedin-handle](https://linkedin.com)
-- **Portfolio:** [yourportfolio.dev](https://yourportfolio.dev)
+
+## Web design
+
+I have designed and built 10 websites for events, startups and individuals, including TEDxVeritasUniversity and New Age Legacy. Full case studies are coming to my portfolio.
+
+---
+
+## Connect
+
+- LinkedIn: [linkedin.com/in/eugene-okoro-daniel-ab363a44b](https://www.linkedin.com/in/eugene-okoro-daniel-ab363a44b)
+
+<!-- Add professional email and portfolio link here when they are ready -->
